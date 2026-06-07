@@ -1,0 +1,46 @@
+[
+  {
+    "name": "playwright-qa-showcase",
+    "url": "https://github.com/keaplat/playwright-qa-showcase",
+    "focus": "Cross-browser web automation",
+    "summary": "Playwright framework with Page Object Model, HTML reporting, fixtures, API examples and CI.",
+    "stack": [
+      "Playwright",
+      "TypeScript",
+      "GitHub Actions"
+    ]
+  },
+  {
+    "name": "api-test-automation",
+    "url": "https://github.com/keaplat/api-test-automation",
+    "focus": "API automation suite",
+    "summary": "Authenticated CRUD coverage with schema validation, negative scenarios, factories and HTML reporting.",
+    "stack": [
+      "Playwright API",
+      "TypeScript",
+      "Zod"
+    ]
+  },
+  {
+    "name": "qa-system-integration-lab",
+    "url": "https://github.com/keaplat/qa-system-integration-lab",
+    "focus": "UI + API + DB integration",
+    "summary": "Storefront demo validated from UI to PostgreSQL with Docker Compose and Playwright.",
+    "stack": [
+      "Playwright",
+      "PostgreSQL",
+      "Docker Compose"
+    ]
+  },
+  {
+    "name": "genai-qa-evals",
+    "url": "https://github.com/keaplat/genai-qa-evals",
+    "focus": "AI quality evaluation",
+    "summary": "Dataset-driven LLM evaluation with reproducible scoring, latency tracking and robustness checks.",
+    "stack": [
+      "Python",
+      "pytest",
+      "LLM Eval"
+    ]
+  }
+]

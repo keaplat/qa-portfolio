@@ -1,0 +1,10 @@
+{
+  "name": "qa-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Index repository for a QA automation portfolio with project catalog, skill matrix and portfolio checks.",
+  "scripts": {
+    "build": "node scripts/build-portfolio.mjs",
+    "validate": "node scripts/validate-portfolio.mjs"
+  }
+}
